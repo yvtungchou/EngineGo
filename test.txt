@@ -1,0 +1,1008 @@
+You step into a place you never thought you'd visit.
+
+A place where only the strongest and bravest survive.
+
+You step into your local fitness center...
+                               
+                               
+             bbbbbbbbbbbbbbbbbb
+            bs                 
+            b       w          
+            b  p            x  
+            b                  
+            bbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 3, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+            bbbbbbbbbbbbbbbbbbb
+           b s                 
+           b       w           
+           b   p           x   
+           b                   
+           bbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 3, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+            bbbbbbbbbbbbbbbbbbb
+           b  s                
+           b   p   w           
+           b               x   
+           b                   
+           bbbbbbbbbbbbbbbbbbbb
+                               
+                               
+(The spartan sees you and attacks! [health down])
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+            bbbbbbbbbbbbbbbbbbb
+           b   s               
+           b       w           
+           b   p           x   
+           b                   
+           bbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+           bbbbbbbbbbbbbbbbbbbb
+          b    s               
+          b       w            
+          b    p          x    
+          b                    
+          bbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+          bbbbbbbbbbbbbbbbbbbbb
+         b     s               
+         b       w             
+         b     p         x     
+         b                     
+         bbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+         bbbbbbbbbbbbbbbbbbbbbb
+        b      s               
+        b       w              
+        b      p        x      
+        b                      
+        bbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+(An athletic lady sees you nearby and calls out!)Hey kid, welcome to the gym. Here's something you gotta know! That X punk over there is the toughest guy in town. If you get too close, he'll roast you. If you want to go talk to Professor Yarger, he's that Y guy. He'll probably encourage you. Z is a door to the back parking lot. I heard that's where some crazy stuff goes down, so be careful.
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+         bbbbbbbbbbbbbbbbbbbbbb
+        b       s              
+        b       w              
+        b               x      
+        b      p               
+        bbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+        bbbbbbbbbbbbbbbbbbbbbbb
+       b        s              
+       b       w               
+       b               x       
+       b       p               
+       bbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+       bbbbbbbbbbbbbbbbbbbbbbbb
+      b         s              
+      b       w                
+      b               x        
+      b        p               
+      bbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+      bbbbbbbbbbbbbbbbbbbbbbbbb
+     b          s              
+     b       w                 
+     b               x         
+     b         p               
+     bbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+     bbbbbbbbbbbbbbbbbbbbbbbbbb
+    b           s              
+    b       w                 y
+    b               x          
+    b          p               
+    bbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+    bbbbbbbbbbbbbbbbbbbbbbbbbbb
+   b            s              
+   b       w                 y 
+   b               x           
+   b           p               
+   bbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+    bbbbbbbbbbbbbbbbbbbbbbbbbbb
+   b             s             
+   b       w                 y 
+   b           p   x           
+   b                           
+   bbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+    bbbbbbbbbbbbbbbbbbbbbbbbbbb
+   b              s            
+   b       w   p             y 
+   b               x           
+   b                           
+   bbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+    bbbbbbbbbbbbbbbbbbbbbbbbbbb
+   b           p   s           
+   b       w                 y 
+   b               x           
+   b                           
+   bbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+   bbbbbbbbbbbbbbbbbbbbbbbbbbbb
+  b            p   s           
+  b       w                 y  
+  b               x            
+  b                            
+  bbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+  bbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+ b             p   s           
+ b       w                 y   
+ b               x             
+ b                             
+ bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+ bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+b              p   s           
+b       w                 y    
+b               x              
+b                              
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+               p   s           
+       w                 y     
+               x               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+               p   s           
+      w                 y      
+              x                
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+               p   s           
+     w                 y       
+             x                 
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+               p   s           
+    w                 y        
+            x                  
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+               p   s           
+   w                 y         
+           x                  z
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                    s          
+   w           p     y         
+           x                  z
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                     s         
+   w                 y         
+           x   p              z
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                      s        
+   w                 y         
+           x                  z
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+   w                 y         
+           x                  z
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+  w                 y          
+          x                  z 
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+ w                 y           
+         x                  z  
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+w                 y            
+        x                  z   
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+                 y             
+       x                  z    
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+                y              
+      x                  z     
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+               y               
+     x                  z      
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s       
+              y                
+    x                  z       
+               p               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                       s      b
+             y                b
+   x                  z       b
+               p              b
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 
+                       s     b 
+            y                b 
+  x                  z       b 
+               p             b 
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbb  
+                       s    b  
+           y                b  
+ x                  z       b  
+               p            b  
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbb  
+                               
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbb  
+                        s   b  
+           y                b  
+ x             p    z       b  
+                            b  
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbb  
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbb   
+                        s  b   
+          y                b   
+x              p   z       b   
+                           b   
+bbbbbbbbbbbbbbbbbbbbbbbbbbbb   
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbb    
+                        s b    
+         y                b    
+               p  z       b    
+                          b    
+bbbbbbbbbbbbbbbbbbbbbbbbbbb    
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbbb   
+                          sb   
+          y                b   
+x              p   z       b   
+                           b   
+bbbbbbbbbbbbbbbbbbbbbbbbbbbb   
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbbb    
+                         sb    
+         y                b    
+               p  z       b    
+                          b    
+bbbbbbbbbbbbbbbbbbbbbbbbbbb    
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbbb     
+                       s b     
+        y                b     
+               p z       b     
+                         b     
+bbbbbbbbbbbbbbbbbbbbbbbbbb     
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbbb      
+                     s  b      
+       y                b      
+               pz       b      
+                        b      
+bbbbbbbbbbbbbbbbbbbbbbbbb      
+                               
+                               
+                               
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+bbbbbbbbbbbbbbbbbbbbbbbb       
+                   s   b       
+      y                b       
+               z       b       
+                       b       
+bbbbbbbbbbbbbbbbbbbbbbbb       
+                               
+                               
+                               
+( you reach the door and proceed to parking_lot )
+health : 2, score : 0
+                               
+                               
+            bbbbbbbbbbbb       
+            b          b       
+            b          b       
+            b  p       b       
+            b          b       
+            b v      h b       
+            b          b       
+            b          b       
+            b          b       
+health : 3, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+                               
+           bbbbbbbbbbbb        
+           b          b        
+           b          b        
+           b   p      b        
+           b          b        
+           b v      h b        
+           b          b        
+           b          b        
+           b          b        
+health : 3, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+                               
+           bbbbbbbbbbbb        
+           b          b        
+           b          b        
+           b          b        
+           b   p      b        
+           b v      h b        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+health : 3, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+           bbbbbbbbbbbb        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+           b v p    h b        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+health : 3, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+            bbbbbbbbbbbb       
+            b          b       
+            b          b       
+            b          b       
+            b          b       
+            b vp     h b       
+            b          b       
+            b          b       
+            b          b       
+            b          b       
+            b          b       
+Oh, someone left a portable bee hive in the parking lot. Ouch! [health down]
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+           bbbbbbbbbbbb        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+           b v p    h b        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+          bbbbbbbbbbbb         
+          b          b         
+          b          b         
+          b          b         
+          b          b         
+          b v  p   h b         
+          b          b         
+          b          b         
+          b          b         
+          b          b         
+          b          b         
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+         bbbbbbbbbbbb          
+         b          b          
+         b          b          
+         b          b          
+         b          b          
+         b v   p  h b          
+         b          b          
+         b          b          
+         b          b          
+         b          b          
+         b          b          
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+        bbbbbbbbbbbb           
+        b          b           
+        b          b           
+        b          b           
+        b          b           
+        b v    p h b           
+        b          b           
+        b          b           
+        b          b           
+        b          b           
+        b          b           
+health : 2, score : 0
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+       bbbbbbbbbbbb            
+       b          b            
+       b          b            
+       b          b            
+       b          b            
+       b v     ph b            
+       b          b            
+       b          b            
+       b          b            
+       b          b            
+       b          b            
+Oh, it's a small jar of honey sitting on the pavement. Don't mind if you do! [score up]
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      bbbbbbbbbbbb             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b v      h b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+You accidently step on the honey, but it doesn't spill because it flows so slowly.
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b v      h b             
+      b        p b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+Oh, it's a small jar of honey sitting on the pavement. Don't mind if you do! [score up]
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b          b             
+      b          b             
+      b v      h b             
+      b          b             
+      b        p b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b          b             
+      b v      h b             
+      b          b             
+      b          b             
+      b        p b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b     k    b             
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b v      h b             
+      b          b             
+      b          b             
+      b          b             
+      b        p b             
+      b          b             
+      b          b             
+      b          b             
+      b     k    b             
+      b          b             
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b v      h b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b        p b             
+      b          b             
+      b          b             
+      b     k    b             
+      b          b             
+      bbbbbbbbbbbb             
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b        p b             
+      b          b             
+      b     k    b             
+      b          b             
+      bbbbbbbbbbbb             
+                               
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b        p b             
+      b     k    b             
+      b          b             
+      bbbbbbbbbbbb             
+                               
+                               
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b          b             
+      b     k  p b             
+      b          b             
+      bbbbbbbbbbbb             
+                               
+                               
+                               
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+       b          b            
+       b          b            
+       b          b            
+       b          b            
+       b          b            
+       b     k p  b            
+       b          b            
+       bbbbbbbbbbbb            
+                               
+                               
+                               
+health : 2, score : 1
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+        b          b           
+        b          b           
+        b          b           
+        b          b           
+        b          b           
+        b     kp   b           
+        b          b           
+        bbbbbbbbbbbb           
+                               
+                               
+                               
+Oh, it's a really killer-looking bush at the end of the parking lot. Pretty cool! [score up]
+health : 2, score : 2
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+         b          b          
+         b          b          
+         b          b          
+         b          b          
+         b          b          
+         b     k    b          
+         b          b          
+         bbbbbbbbbbbb          
+                               
+                               
+                               
+The bush feels surprisingly leafy and soft. You can feel the score up happening in your soul.
+health : 2, score : 2
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+          b          b         
+          b          b         
+          b          b         
+          b          b         
+          b          b         
+          b    pk    b         
+          b          b         
+          bbbbbbbbbbbb         
+                               
+                               
+                               
+Oh, it's a really killer-looking bush at the end of the parking lot. Pretty cool! [score up]
+health : 2, score : 2
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+           b          b        
+           b   p k    b        
+           b          b        
+           bbbbbbbbbbbb        
+                               
+                               
+                               
+health : 2, score : 2
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+            b          b       
+            b          b       
+            b          b       
+            b          b       
+            b          b       
+            b  p  k    b       
+            b          b       
+            bbbbbbbbbbbb       
+                               
+                               
+                               
+health : 2, score : 2
+Please make a decision...
+Your options are "n", "e", "s", "w", "quit"
+Oof. That hurts. You will need to return home to recover after that sick burn. On reddit, fortunately, you are still a champion.
